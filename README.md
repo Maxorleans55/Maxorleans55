@@ -28,8 +28,8 @@ I'm a Computer Science student at the University of Ghana with a focus on digita
 <table>
   <tr>
     <td width="33%" valign="top">
-      <h3><a href="https://github.com/Maxorleans55/e2ee-couple-app">UsTwo</a></h3>
-      An end-to-end encrypted chat app for couples.<br/><br/>
+      <h3><a href="https://github.com/SecureDatabase-Inc/Roblox-plus-one-wings">Plus one Wing Roblox Game</a></h3>
+      A Roblox game to stimulate legon campus activities and other adventurous worlds.<br/><br/>
       <sub>React Native, Expo</sub>
     </td>
     <td width="33%" valign="top">
