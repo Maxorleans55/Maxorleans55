@@ -30,7 +30,7 @@ I'm a Computer Science student at the University of Ghana with a focus on digita
     <td width="33%" valign="top">
       <h3><a href="https://github.com/SecureDatabase-Inc/Roblox-plus-one-wings">Plus one Wing Roblox Game</a></h3>
       A Roblox game to stimulate legon campus activities and other adventurous worlds.<br/><br/>
-      <sub>React Native, Expo</sub>
+      <sub>Lua, Python</sub>
     </td>
     <td width="33%" valign="top">
       <h3><a href="https://github.com/Maxorleans55/christmas-tree-gallery">Christmas Tree Gallery</a></h3>
