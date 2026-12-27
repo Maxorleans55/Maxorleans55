@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://maxorleans55.github.io/Portfolio-Application-/"><img src="https://img.shields.io/badge/Portfolio-Open%20site-8b5cf6?style=flat-square&labelColor=07061a" alt="Portfolio"/></a>
+  <a href="https://max-3d-port.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Open%20site-8b5cf6?style=flat-square&labelColor=07061a" alt="Portfolio"/></a>
   <a href="https://linkedin.com/in/maxwell-agyakwa-otsiwa"><img src="https://img.shields.io/badge/LinkedIn-Connect-5eead4?style=flat-square&logo=linkedin&logoColor=5eead4&labelColor=07061a" alt="LinkedIn"/></a>
   <a href="mailto:maotsiwa@st.ug.edu.gh"><img src="https://img.shields.io/badge/Email-Say%20hello-f5c542?style=flat-square&logo=gmail&logoColor=f5c542&labelColor=07061a" alt="Email"/></a>
   <a href="https://twitch.tv/max_orleans55"><img src="https://img.shields.io/badge/Twitch-Watch-a78bfa?style=flat-square&logo=twitch&logoColor=a78bfa&labelColor=07061a" alt="Twitch"/></a>
